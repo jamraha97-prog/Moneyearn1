@@ -1,0 +1,120 @@
+import type { LiveOrder, WithdrawalTickerItem } from '../types/watchpay';
+
+export const MERCHANT_UPI_ID = 'usadubai@ptyes';
+export const COMMISSION_PERCENT = 45;
+
+export const SUPPORTED_PLATFORMS = [
+  '1Win',
+  'Stake',
+  'Parimatch',
+  '4Rabet',
+  '1xBet',
+  'MelBet',
+  'Betway',
+  'Dafabet',
+  'BC.Game',
+  'Mostbet',
+] as const;
+
+export const INITIAL_WITHDRAWALS: WithdrawalTickerItem[] = [
+  { id: 'w-1', user: 'Arjun Mehta', amount: 349, platform: 'Dafabet', timeAgo: '1m ago' },
+  { id: 'w-2', user: 'Sofia_R', amount: 999, platform: 'Betway', timeAgo: '2m ago' },
+  { id: 'w-3', user: 'Zain Khan', amount: 600, platform: 'MelBet', timeAgo: '4m ago' },
+  { id: 'w-4', user: 'Priya_V', amount: 200, platform: 'Parimatch', timeAgo: '6m ago' },
+  { id: 'w-5', user: 'Kabir Sharma', amount: 749, platform: 'Mostbet', timeAgo: '8m ago' },
+  { id: 'w-6', user: 'Neha Patel', amount: 849, platform: '1Win', timeAgo: '11m ago' },
+  { id: 'w-7', user: 'Rohan_D', amount: 99, platform: 'Stake', timeAgo: '14m ago' },
+];
+
+export const LIVE_ORDERS_DATA: LiveOrder[] = [
+  {
+    id: 'ord-99-melbet',
+    amount: 99,
+    bonus: Math.round(99 * 0.45),
+    platform: 'MELBET',
+    status: 'sold_out',
+    cycleSeconds: 2,
+    etaMinutes: 2,
+    requestCode: 'WP-9921-MB',
+    channel: 'UPI Instant',
+  },
+  {
+    id: 'ord-200-parimatch',
+    amount: 200,
+    bonus: Math.round(200 * 0.45),
+    platform: 'PARIMATCH',
+    status: 'available',
+    cycleSeconds: 3,
+    etaMinutes: 2,
+    requestCode: 'WP-2004-PM',
+    channel: 'UPI Instant',
+  },
+  {
+    id: 'ord-349-dafabet',
+    amount: 349,
+    bonus: Math.round(349 * 0.45),
+    platform: 'DAFABET',
+    status: 'sold_out',
+    cycleSeconds: 3,
+    etaMinutes: 3,
+    requestCode: 'WP-3490-DF',
+    channel: 'UPI Instant',
+  },
+  {
+    id: 'ord-499-melbet',
+    amount: 499,
+    bonus: Math.round(499 * 0.45),
+    platform: 'MELBET',
+    status: 'available',
+    cycleSeconds: 5,
+    etaMinutes: 1,
+    requestCode: 'WP-4998-MB',
+    channel: 'UPI Instant',
+  },
+  {
+    id: 'ord-600-1win',
+    amount: 600,
+    bonus: Math.round(600 * 0.45),
+    platform: '1WIN',
+    status: 'available',
+    cycleSeconds: 2,
+    etaMinutes: 2,
+    requestCode: 'WP-6005-1W',
+    channel: 'UPI Instant',
+  },
+  {
+    id: 'ord-749-mostbet',
+    amount: 749,
+    bonus: Math.round(749 * 0.45),
+    platform: 'MOSTBET',
+    status: 'available',
+    cycleSeconds: 3,
+    etaMinutes: 2,
+    requestCode: 'WP-7492-MS',
+    channel: 'UPI Instant',
+  },
+  {
+    id: 'ord-849-stake',
+    amount: 849,
+    bonus: Math.round(849 * 0.45),
+    platform: 'STAKE',
+    status: 'available',
+    cycleSeconds: 2,
+    etaMinutes: 3,
+    requestCode: 'WP-8499-ST',
+    channel: 'UPI Instant',
+  },
+  {
+    id: 'ord-999-betway',
+    amount: 999,
+    bonus: Math.round(999 * 0.45),
+    platform: 'BETWAY',
+    status: 'sold_out',
+    cycleSeconds: 5,
+    etaMinutes: 4,
+    requestCode: 'WP-9991-BW',
+    channel: 'UPI Instant',
+  },
+];
+
+export const REPLACEMENT_AMOUNTS = [99, 149, 200, 299, 349, 499, 600, 749, 849, 999];

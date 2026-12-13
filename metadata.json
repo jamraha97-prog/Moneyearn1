@@ -1,0 +1,6 @@
+{
+  "name": "WatchPay",
+  "description": "WatchPay live payout orders, instant 45% commission, and UPI checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
