@@ -98,12 +98,6 @@ export function WalletModal({
                 id="wallet-modal-title"
                 className="text-lg font-bold text-slate-900 dark:text-white"
                 style={{ fontFamily: 'var(--font-display)' }}
-              >
-                Wallet &amp; Commission
-              </h3>
-              <p className="text-xs text-slate-500 dark:text-slate-400">
-                Minimum withdrawal: ₹100
-              </p>
             </div>
           </div>
 
